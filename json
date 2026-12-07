@@ -1,0 +1,13 @@
+{
+  "name": "snyk-e2e-test-app",
+  "version": "1.0.0",
+  "description": "Sample app to test Snyk Code, Open Source, and GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.15"
+  }
+}
